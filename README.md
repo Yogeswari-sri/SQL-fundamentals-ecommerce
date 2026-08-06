@@ -1,4 +1,3 @@
-SQL queries and operators for EcommerceDB analytics
 
 📌 Overview
 This repository contains SQL practice scripts for an EcommerceDB schema. It demonstrates query techniques and operator usage to analyze product and sales data, ranging from fundamentals to exam‑level mixed conditions.
@@ -13,12 +12,15 @@ Comparison Operators – Identify sales records with specific quantities.
 Arithmetic Operators – Perform calculations on columns (e.g., price adjustments, adding constants to sales amounts).
 
 Logical Operators – Combine conditions with AND / OR for flexible filtering.
+-----------------------------
 
 NULL Checks – Use IS NULL / IS NOT NULL to validate missing product IDs.
 
 IN / NOT IN – Retrieve products by specific IDs or exclude certain IDs.
 
 BETWEEN / NOT BETWEEN – Filter products within or outside price ranges.
+
+---------------------------
 
 LIKE / NOT LIKE – Search product names by patterns (starts with “M”, ends with “e”, contains “phone”, excludes “S”).
 
