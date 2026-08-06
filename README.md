@@ -2,7 +2,7 @@ SQL queries and operators for EcommerceDB analytics
 
 📌 Overview
 This repository contains SQL practice scripts for an EcommerceDB schema. It demonstrates query techniques and operator usage to analyze product and sales data, ranging from fundamentals to exam‑level mixed conditions.
-
+---------------------------
 🔑 Key Features
 DISTINCT & Aliasing (AS) – Extract unique product names and IDs with clear column naming.
 
@@ -24,10 +24,14 @@ LIKE / NOT LIKE – Search product names by patterns (starts with “M”, ends 
 
 Mixed Queries (Exam Level) – Combine multiple conditions (e.g., price ranges with name patterns, sales quantity ranges, product IDs with price filters).
 
+---------------------------------------------
+
 🛠️ Tech Stack
 Database: SQL Server / MySQL (EcommerceDB schema)
 
-Queries: SELECT, DISTINCT, AS, WHERE, Comparison, Arithmetic, Logical, NULL, IN/NOT IN, BETWEEN, LIKE, Mixed Conditions
+Queries: SELECT, DISTINCT, AS, WHERE, Comparison, Arithmetic, Logical, NULL, IN/NOT IN, BETWEEN, LIKE, Mixed Conditions.
+
+-----------------------------------
 
 🎯 Learning Outcomes
 Hands‑on practice with SQL fundamentals and advanced filtering
@@ -39,6 +43,8 @@ select distinct product_name as Product_Name
 from product;
 <img width="1593" height="729" alt="image" src="https://github.com/user-attachments/assets/9bbdda62-d3fb-445a-b539-b56cdee3b70a" />
 
+------------------------------------------
+
 select distinct product_id 
 from product;
 <img width="1600" height="729" alt="image" src="https://github.com/user-attachments/assets/0eab1bd8-f99d-4808-99d5-0f5ab3dc5ec3" />
@@ -46,6 +52,8 @@ from product;
 select price as Product_Price
 from product;
 <img width="1600" height="759" alt="image" src="https://github.com/user-attachments/assets/7a640d25-00e8-426b-8ecc-8343e481707d" />
+
+---------------------------------
 
 -- WHERE CLAUSE
 select price
@@ -104,6 +112,8 @@ select * from product
 where price is NOT NULL;
 <img width="1600" height="842" alt="image" src="https://github.com/user-attachments/assets/4974c2c4-851d-4824-b217-f5f9a62c2071" />
 
+-------------------------
+
 -- IN / NOT IN
 select * from product
 where product_id IN (1,3,5);
@@ -113,6 +123,8 @@ select * from product
 where product_id NOT IN (2,4,6);
 <img width="1591" height="842" alt="image" src="https://github.com/user-attachments/assets/c27311ad-fd57-40a6-9793-0a10f56fdbb5" />
 
+------------------------
+
 -- BETWEEN / NOT BETWEEN
 select * from product
 where price BETWEEN 1000 and 20000;
@@ -121,6 +133,8 @@ where price BETWEEN 1000 and 20000;
 select * from product
 where price NOT BETWEEN 5000 and 50000;
 <img width="1596" height="852" alt="image" src="https://github.com/user-attachments/assets/a7f86cae-d620-4aa0-8dd4-f6b9d4595087" />
+
+------------------------
 
 -- LIKE / NOT LIKE
 select * from product
@@ -134,6 +148,8 @@ where product_name LIKE '%e';  -- END WITH E
 select * from product
 where product_name LIKE '%phone%';    -- CONTAIN PHONE
 <img width="1583" height="850" alt="image" src="https://github.com/user-attachments/assets/fcb2b771-1a26-4c9f-9e69-fe8ebde91499" />
+
+----------------------------------
 
 select * from product
 where product_name NOT LIKE 'S%';     -- NOT START WITH S
